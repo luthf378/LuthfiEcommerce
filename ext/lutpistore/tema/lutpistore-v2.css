@@ -297,3 +297,22 @@ html.dark .dw-pdp-price strong{color:var(--gold)}
 .dw-heart{color:#0f1b33}
 .dw-heart.on{color:var(--danger)}
 html.dark .dw-qv-btn{background:rgba(16,26,48,.92)}
+
+/* Pilihan mata uang disembunyikan: toko hanya Rupiah */
+.nb-currencies,a.dropdown-item[href*="currency="]{display:none!important}
+/* Link masuk admin di footer */
+.dw-f-admin{color:inherit;display:inline-flex;align-items:center;gap:8px}
+.dw-f-admin:hover{color:var(--gold);text-decoration:none}
+/* Keranjang di HP: tiap barang disusun ke bawah supaya harga tidak terpotong */
+@media(max-width:767px){
+  .cm-sc-product-listing .table-responsive{overflow:visible}
+  .cm-sc-product-listing .table,.cm-sc-product-listing tbody{display:block;width:100%}
+  .cm-sc-product-listing thead{display:none}
+  .cm-sc-product-listing tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px 12px;padding:18px 0;border-bottom:1px solid var(--border)}
+  .cm-sc-product-listing .table tbody tr>th,.cm-sc-product-listing .table tbody tr>td{display:block;padding:0!important;border:0!important}
+  .cm-sc-product-listing .table tbody tr>th,.cm-sc-product-listing .table tbody tr>td:nth-of-type(2){grid-column:1/-1}
+  .cm-sc-product-listing .table tbody tr>td:first-of-type{display:none}
+  .cm-sc-product-listing .table tbody tr>td:nth-of-type(2){font-size:13px;color:var(--muted)}
+  .cm-sc-product-listing .table tbody tr>td:last-of-type{white-space:nowrap;font-weight:700}
+  .dw-p-shopping_cart .dw-themebox{display:none}
+}

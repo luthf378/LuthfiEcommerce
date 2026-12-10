@@ -304,7 +304,7 @@ class hook_shop_siteWide_lutpistore {
     return '<script>' . $js . '</script>'
       . '<div class="dw-announce"><span>Bayar di tempat (COD) untuk setiap pesanan</span><span class="dw-sep">·</span>' . (($si = $this->ship_info()) ? '<span>Gratis ongkir belanja min. ' . $GLOBALS['currencies']->format($si['over']) . '</span>' : '<span>Kasur pilihan, garansi resmi</span>') . '<span class="dw-sep">·</span><a href="https://wa.me/' . $this->wa_number() . '" target="_blank" rel="noopener">Tanya via WhatsApp</a></div>'
       . '<header class="dw-header"><div class="dw-head-in"><div class="dw-head-left">' . $left . '</div>' . $logo
-      . '<form class="dw-searchbar" id="dw-searchbar" action="' . $this->link('advanced_search_result.php') . '" method="get" role="search"><i class="fas fa-search"></i><input type="search" name="keywords" placeholder="Cari kasur, misalnya spring bed, latex, bantal…" aria-label="Cari produk" required><button type="submit">Cari</button></form>'
+      . '<form class="dw-searchbar" id="dw-searchbar" action="' . $this->link('advanced_search_result.php') . '" method="get" role="search"><i class="fas fa-search"></i><input type="search" name="keywords" placeholder="Cari kasur, misalnya springbed, bantal, guling…" aria-label="Cari produk" required><button type="submit">Cari</button></form>'
       . '<div class="dw-head-right">' . $icons . '</div></div>'
       . '<nav class="dw-catnav" id="dw-catnav"><div class="dw-catnav-in">' . $all . $cats . '<span class="dw-catnav-acct">' . $acct . '</span></div></nav></header>';
   }
@@ -579,6 +579,7 @@ class hook_shop_siteWide_lutpistore {
       . '<a class="dw-f-cta" href="' . $this->link('contact_us.php') . '">Kirim pesan <i class="fas fa-arrow-right"></i></a></div>'
       . $col('Belanja', $shop) . $col('Layanan', $svc) . $col('Informasi', $info)
       . '</div><div class="dw-f-bottom"><span>&copy; ' . date('Y') . ' LutpiStore' . ($city ? ' &middot; ' . htmlspecialchars($city) : '') . '</span>'
-      . '<span class="dw-f-pay"><i class="fas fa-hand-holding-usd"></i> Pembayaran: Bayar di tempat (COD)</span></div></footer>';
+      . '<span class="dw-f-pay"><i class="fas fa-hand-holding-usd"></i> Pembayaran: Bayar di tempat (COD)</span>'
+      . '<a class="dw-f-admin" href="admin/login.php" rel="nofollow"><i class="fas fa-user-shield"></i> Login Admin</a></div></footer>';
   }
 }

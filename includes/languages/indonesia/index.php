@@ -23,6 +23,6 @@ define('TEXT_ALL_MANUFACTURERS', 'Semua Produsen');
 // seo
 if ( ($category_depth == 'top') && (!isset($_GET['manufacturers_id'])) ) {
   define('META_SEO_TITLE', 'Index Page Title');
-  define('META_SEO_DESCRIPTION', 'LutpiStore: kasur dan perlengkapan tidur pilihan. Spring bed, latex, foam, dan bantal. Bayar di tempat (COD).');
+  define('META_SEO_DESCRIPTION', 'LutpiStore: kasur dan perlengkapan tidur pilihan. Springbed, bantal, dan guling. Bayar di tempat (COD).');
 }
 

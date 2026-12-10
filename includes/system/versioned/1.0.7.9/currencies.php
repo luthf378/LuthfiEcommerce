@@ -90,15 +90,9 @@
     }
 
     public function set_currency() {
-      if (!isset($_SESSION['currency']) || isset($_GET['currency']) || ( (USE_DEFAULT_LANGUAGE_CURRENCY == 'true') && (LANGUAGE_CURRENCY != $_SESSION['currency']) ) ) {
-        if (isset($_GET['currency']) && $GLOBALS['currencies']->is_set($_GET['currency'])) {
-          $_SESSION['currency'] = $_GET['currency'];
-        } else {
-          $_SESSION['currency'] = ((USE_DEFAULT_LANGUAGE_CURRENCY == 'true') && $GLOBALS['currencies']->is_set(LANGUAGE_CURRENCY)) ? LANGUAGE_CURRENCY : DEFAULT_CURRENCY;
-        }
-
-        $GLOBALS['currency'] =& $_SESSION['currency'];
-      }
+      // LutpiStore hanya memakai mata uang utama (Rupiah); parameter ?currency= diabaikan.
+      $_SESSION['currency'] = DEFAULT_CURRENCY;
+      $GLOBALS['currency'] =& $_SESSION['currency'];
     }
 
   }

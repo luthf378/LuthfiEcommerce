@@ -170,7 +170,7 @@
   var empty=[
     ['dw-p-shopping_cart','.cm-sc-no-products','fas fa-bed','Keranjang masih kosong','Yuk pilih kasur favorit Anda.','semua_produk.php','Mulai belanja'],
     ['dw-p-testimonials','.alert-info','far fa-comment-dots','Belum ada testimoni','Testimoni dari pembeli akan tampil di sini setelah mereka berbagi pengalaman.','semua_produk.php','Lihat produk'],
-    ['dw-p-advanced_search_result','.contentText .alert-info','fas fa-search','Produk tidak ditemukan','Coba kata lain yang lebih umum, misalnya “spring bed” atau “latex”.','semua_produk.php','Lihat semua produk'],
+    ['dw-p-advanced_search_result','.contentText .alert-info','fas fa-search','Produk tidak ditemukan','Coba kata lain yang lebih umum, misalnya “springbed” atau “bantal”.','semua_produk.php','Lihat semua produk'],
     ['dw-p-specials','.contentText .alert-info','fas fa-tag','Belum ada promo','Nantikan penawaran spesial berikutnya.','semua_produk.php','Lihat semua produk'],
     ['dw-p-products_new','.contentText .alert-info','far fa-star','Belum ada produk baru','Produk baru akan tampil di sini.','semua_produk.php','Lihat semua produk'],
     ['dw-p-account_history','.alert-info','fas fa-receipt','Belum ada pesanan','Pesanan Anda akan tercatat di sini setelah checkout.','semua_produk.php','Mulai belanja'],
@@ -424,7 +424,7 @@
     if(h1){h1.textContent='Cari produk';var ip=document.createElement('p');ip.className='dw-intro';ip.innerHTML='Ketik nama produk, lalu persempit dengan kategori atau kisaran harga. Ingin melihat semuanya? <a href="semua_produk.php">Buka katalog lengkap</a>.';h1.parentNode.insertBefore(ip,h1.nextSibling)}
     ['#entryManufacturers','#entryIncludeSubs'].forEach(function(q){var e=document.querySelector(q);if(e){var g=e.closest('.form-group');if(g)g.classList.add('dw-hide')}});
     document.querySelectorAll('#bodyContent [data-toggle="modal"],#bodyContent a[href="#helpSearch"],#bodyContent .buttonSet .btn-light').forEach(function(b){b.classList.add('dw-hide')});
-    var kw=document.getElementById('inputKeywords');if(kw){if(kw.value==='%')kw.value='';kw.placeholder='Contoh: spring bed, latex, bantal';}
+    var kw=document.getElementById('inputKeywords');if(kw){if(kw.value==='%')kw.value='';kw.placeholder='Contoh: springbed, bantal, guling';}
     var pf=document.getElementById('PriceFrom'),pt=document.getElementById('PriceTo');if(pf)pf.placeholder='Min. (Rp)';if(pt)pt.placeholder='Maks. (Rp)';
   }
   // tab kategori beranda
