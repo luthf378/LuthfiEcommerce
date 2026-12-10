@@ -567,6 +567,7 @@ class hook_shop_siteWide_lutpistore {
     $svc = $in
       ? [[$this->link('account.php'), 'Akun saya'], [$this->link('account_history.php'), 'Riwayat pesanan'], [$this->link('address_book.php'), 'Buku alamat'], [$this->link('cek_pesanan.php'), 'Cek status pesanan'], [$this->link('wishlist.php'), 'Favorit'], [$this->link('shopping_cart.php'), 'Keranjang'], [$this->link('logoff.php'), 'Keluar']]
       : [[$this->link('login.php'), 'Masuk'], [$this->link('create_account.php'), 'Buat akun'], [$this->link('cek_pesanan.php'), 'Cek status pesanan'], [$this->link('wishlist.php'), 'Favorit'], [$this->link('shopping_cart.php'), 'Keranjang']];
+    $svc[] = ['admin/login.php', 'Login Admin'];
     $info = [[$this->link('shipping.php'), 'Pengiriman &amp; Pengembalian'], [$this->link('conditions.php'), 'Syarat &amp; Ketentuan'], [$this->link('privacy.php'), 'Kebijakan Privasi &amp; Cookie'], [$this->link('contact_us.php'), 'Hubungi kami']];
 
     return '<footer class="dw-footer"><div class="dw-f-in">'
@@ -580,6 +581,6 @@ class hook_shop_siteWide_lutpistore {
       . $col('Belanja', $shop) . $col('Layanan', $svc) . $col('Informasi', $info)
       . '</div><div class="dw-f-bottom"><span>&copy; ' . date('Y') . ' LutpiStore' . ($city ? ' &middot; ' . htmlspecialchars($city) : '') . '</span>'
       . '<span class="dw-f-pay"><i class="fas fa-hand-holding-usd"></i> Pembayaran: Bayar di tempat (COD)</span>'
-      . '<a class="dw-f-admin" href="admin/login.php" rel="nofollow"><i class="fas fa-user-shield"></i> Login Admin</a></div></footer>';
+      . '</div></footer>';
   }
 }
